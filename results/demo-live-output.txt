@@ -1,0 +1,19 @@
+INCIDENTRELAY / evidence-bound support triage
+Ticket V17 · Object storage
+A presigned PUT returns signature mismatch with content-type application/octet-stream; expected image/png MIME was specified when signing.
+{
+  "agent": "support-agent",
+  "retrieved_approved_ids": [
+    "F05"
+  ],
+  "fallback_runbook": false,
+  "decision": "F05",
+  "approved_reference": "IR-APPROVED-FIX F05 | Object storage | signed upload content type mismatch | Evidence: Signed metadata expects image/png, while client sends application/octet-stream; staging response reports signature mismatch. | Proposal: Align content type at signing and upload; confirm with an empty non-sensitive test object and verify checksum. | Human-reviewed synthetic fixture; advisory only.",
+  "action_state": "PROPOSED_ONLY",
+  "token_usage": {
+    "prompt": 181,
+    "generated": 3
+  },
+  "latency_ms": 1177.9
+}
+Advice only. No production action executed.
